@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/6.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- مكتبة Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* تصميم Toast زهري */
+        .custom-toast {
+            background: linear-gradient(135deg, #ff9ccf, #ff6eb4); /* زهري جذاب */
+            color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            font-weight: 500;
+        }
+
+        .custom-toast .toast-header {
+            background: transparent;
+            border-bottom: none;
+            color: white;
+            font-weight: 600;
+        }
+
+        .custom-toast .btn-close {
+            filter: invert(1); /* يجعل زر الإغلاق أبيض */
+        }
+    </style>
+</head>
+<body>
+    <div class="footer Container">
+        <div class="socialicon">
+            <a href=""><i class="fa-brands fa-facbook"></i></a>
+            <a href=""><i class="fa-brands fa-instgram"></i></a>
+            <a href=""><i class="fa-brands fa-twitter"></i></a>
+            <a href=""><i class="fa-brands fa-google-plus"></i></a>
+            <a href=""><i class="fa-brands fa-youtube"></i></a>
+        </div>
+        <div class="footernav">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About caffee</a></li>
+                <li><a href="">contact us</a></li>
+                <li><a href="">gallery</a></li>
+                <li><a href="">menu</a></li>
+            </ul>
+            <section class="home" id="home"></section>
+            <div class="content">
+                <h3 class="h31"><span class="span-co">Coffe</span> is the mood of the arabs</h3>
+                <p>we will offer you a unique and varied of coffee and sweets</p>
+                
+                <input type="text" id="searchinput" placeholder=" Search here...">
+                <button onclick="search()">search</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification HTML -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+        <div id="searchToast" class="toast custom-toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header">
+                <strong class="me-auto">Notification</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body">
+                Welcome to our Coffee Shop website!
+            </div>
+        </div>
+    </div>
+
+    <!-- مكتبة Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // عرض Toast تلقائي بعد ثانيتين
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const toastEl = document.getElementById('searchToast');
+                const toast = new bootstrap.Toast(toastEl, { delay: 4000 });
+                toast.show();
+            }, 2000);
+        });
+
+        // دالة البحث مع Toast
+        function search() {
+            const query = document.getElementById('searchinput').value;
+            
+            const toastEl = document.getElementById('searchToast');
+            const toastBody = toastEl.querySelector('.toast-body');
+            toastBody.textContent = 'You will be looking for ' + query;
+            const toast = new bootstrap.Toast(toastEl, { delay: 4000 });
+            toast.show();
+        }
+    </script>
+</body>
+</html>

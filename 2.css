@@ -1,0 +1,1018 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@600&display=swap');
+
+
+body{
+    margin: 0rem;
+}
+header {
+    position: fixed; /*تخلي الهيدر ثابت في راس الشاشة حتئ لوتحركنا  */
+    top: 0; /*موقع الهيدر اعلئ الشاشه*/
+    left: 0; /*  من اليسار */
+    right: 0; /*  الهيدر من اليمين */
+    box-sizing: border-box; /* تشمل الحواف padding والحدود في حساب العرض والارتفاع */
+    margin: 0; /*  تبعد الهوامش  اللي حول العنصر */
+    background-color: #232323; 
+    display: flex; /*  تخطيط مرن توزع العناصر بالتساوي وحسب الحاجه*/
+    justify-content: space-between; /*توزيع العناصر بشكل متساو علئ المحور(الأفقي) */
+    align-items: center; /* تخلي العناصر في الوسط علئ مستوئ المحور الراسي */
+    padding: 30px 10%; 
+    height: 80px; /* ارتفاع الهيدر*/
+}
+
+p{
+    color: #000;
+    font-style: italic;
+}
+li,a{
+    font-family:sans-serif;
+    font-weight: 500px;
+    font-size: 16px;
+    color: #edf0f1;
+    text-decoration: none;
+}
+
+.logo{
+    cursor: pointer;
+    color: #edf0f1;
+    display: block;/* عشان لما نكتب بعده شيء ينزل في سطر ثاني*/
+    
+   
+}
+.first-letter{
+    font-style: italic;
+    color: rgb(190, 35, 35);
+    
+
+}
+.nav__links{
+    list-style: none;/*تبعد الرموز من القوائم*/
+}
+.nav__links li{
+    display:inline-block;/* عشان يكونوا عناصر الهيدر في سطر واحد*/
+    padding: 0px 20px;/* تسوي بين العناصر  مساحه*/
+}
+.nav__links li a{
+    transition: all 0.3s ease ;
+}
+.nav__links li a:hover{
+    color: rgb(190, 35, 35);
+}
+
+
+
+
+
+
+
+/*home*/
+
+.home{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background:url(../img/55.jpg) no-repeat;
+    background-size:cover;
+}
+.home .content{
+    max-width:40rem;
+    text-align: left;
+   
+}
+
+.home .content{
+    font-size: 2rem;
+}
+.h31{
+    color: brown;
+    font-style:italic;
+}
+.span-co{
+    font-size: 3rem;
+}
+
+
+
+
+
+
+/* about coffee*/
+
+.heading .hh1{
+    color: #990b0b;
+    font-size: 55px;/* كبرنا الخط حق ال about us*/
+    text-align: center;/*خليناه وسط*/
+    margin-top: 35px;/*مساحه من فوق*/
+    font-style:initial;
+    
+}
+.cont{
+    display: flex;
+    justify-content: center;
+    align-items: center;/* خلينا الكتابه في الوسط*/
+    width: 90%;
+    margin: 65px auto;
+
+}
+.he-cont{
+    flex: 1;
+    width: 600px;
+    margin: 0px 25px;/* مساحه للعنر وما يحيط به*/
+    animation: fadeInRight 0.8s ease;/*تاثير حركة العناصر*/
+
+}
+.he-cont h2{
+    font-size: 38px;
+    margin-bottom:20px ;/* عشان تبعد مسافه عن االكلام اللي تحتها*/
+    color: #222;
+
+}
+.he-cont p{
+    font-size: 24px;
+    line-height: 1.5;/* ارتفاع السطور عن بعضها البعض*/
+    margin-bottom: 40px;
+    color: #666;
+    font-family: "Arial" , sans-serif;
+    
+}
+.he-image{
+    flex: 1;
+    width: 800px;
+    margin: auto;
+    animation: fadeInRight 2s ease;
+}
+img{
+    border-radius: 10px;
+}
+
+}
+@keyframes fadeInRight{/* نحدد القواعد الخاصه ب الانمييشن*/
+    0%{
+        opacity: 0;/*البدايه تكون شفافه*/
+        transform: translateY(50px);/*يبداء من اليمين*/
+    }
+    100%{
+        opacity: 0;/*النهاية ايضا تكون غير شفافخ*/
+        transform: translateY(0px);/* يتحرك الى موضعه الاصلي*/
+    }
+}
+@keyframes fadeInRight {
+    0%{
+        opacity: 0;
+        transform: translatex(-50px);
+    }
+    100%{
+        opacity: 1;
+        transform: translatex(0px);
+    }
+}
+
+}
+
+
+
+
+
+
+
+
+/* Menu container */
+#menu {
+    padding: 25px 0; /*  حشوة أعلى وأسفل للعنصر */
+}
+
+/* Menu title */
+.menu-title {
+    color: #990b0b;
+    text-align: center;
+    margin-bottom: 20px; /*  هامش أسفل العنوان */
+}
+
+
+#section {
+    padding: 25px 0; /*  حشوة أعلى وأسفل للعنصر */
+    text-align: center; /* محاذاة النص إلى المركز */
+    font-size: 2rem; /* تحديد حجم الخط */
+}
+
+
+#menu_row {
+    display: flex; /*  لترتيب العناصر */
+    justify-content: space-around; /* توزيع المساحة بين العناصر بالتساوي */
+    padding: 0 100px; 
+}
+
+
+#menu_col {
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); /*  ظل خفيف حول العمود */
+    border: 1px solid #bbb; /* حدود خفيفة حول العمود */
+    background-color: #fff; /* لون خلفية العمود */
+    margin: 10px; /*  هامش حول العمود */
+    padding: 10px; /*  مسافه داخل العمود */
+    flex: 1; /*  أن العمود يأخذ المساحة المتاحة بالتساوي */
+}
+
+
+#menu_col h2 {
+    background-color: rgb(190, 35, 35); 
+    color: #fff;
+    text-align: center; /*  النص إلى الوسط */
+    padding: 15px; /*  مسافه داخل العناوين */
+    border-radius: 8px; /* نخلي زوايا العناوين دائرية */
+    font-family: 'Arial', sans-serif;
+    font-size: 1.5rem; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 5); /*  ظل حول العناوين لإعطاء عمق */
+    margin: 10px 0; /*  هامش فوق وتحت العناوين */
+    transition: background-color 0.3s, transform 0.3s; /* تأثيرات عند تغيير الحالة (المرور) */
+}
+
+#menu_col h2:hover {
+    background-color: rgb(255, 69, 69); /* تغيير لون الخلفية عند تمرير الماوس */
+    transform: scale(1.05); /* تكبير العنوان قليلاً عند تمرير الماوس */
+}
+
+
+#image {
+    width: 150px;
+    height: 150px; 
+    border-radius: 50%; /*  الصورة دائرية */
+    padding: 5px; /*  مسافه داخل الإطار */
+    border: 2px solid rgb(20, 60, 25); /*  حدود ملونة حول الصورة */
+}
+
+#image img {
+    width: 100%; /*  عرض الصورة 100% من الإطار */
+    height: 100%; /*  ارتفاع الصورة 100% من الإطار */
+    border-radius: 50%; /*  الصورة داخل الإطار دائرية */
+    object-fit: cover; /* تغطية الإطار بالصورة بدون تشويه */
+}
+
+
+.box {
+    display: flex; /* استخدام نظام الفليكس لتوزيع العناصر داخل الصندوق */
+    flex-direction: column; /* ترتيب العناصر عمودياً */
+    align-items: center; /*  العناصر إلى الوسط */
+    text-align: center; /*  النص في الصندوق إلى الوسط */
+    margin: 10px 0; /*  هامش عمودي بين الصناديق */
+}
+
+
+.add-to-cart {
+    background-color: #993636e3; /* لون خلفية الزر */
+    color: #fff; /* لون النص في الزر */
+    border: none; /* نبعد الحدود  */
+    padding: 10px 15px; /*  مسافات داخل الزر */
+    cursor: pointer; /* تغيير شكل المؤشر عند المرور على الزر */
+    transition: background-color 0.3s; /* تأثير سلس عند تغيير لون الزر */
+    border-radius: 10%;
+}
+
+.add-to-cart:hover {
+    background-color: #990b0b; /* تغيير لون الخلفية عند تمرير الماوس */
+}
+
+
+h2 {
+    text-align: center; /*  النص إلى الوسط */
+    margin-top: 20px; /*  هامش فوق */
+    font-size: 1.5rem; /*  حجم الخط */
+}
+
+
+
+
+
+
+
+
+   /*gallery style*/
+   .gallery-section {
+    padding: 50px 0 100px; /*  مسافة داخلية 50 بكسل من طالع و100 بكسل من نازل */
+}
+
+.gallery-section .gallery-list {
+    display: flex; /* يجعل العناصر داخل .gallery-list تتوزع بشكل أفقي */
+    flex-wrap: wrap; /* يسمح للعناصر بالانتقال إلى السطر التالي إذا لم يكن هناك مساحة كافية */
+    gap: 30px; /* يحدد المسافة بين العناصر (30 بكسل) */
+}
+
+.section-title {
+    font-size: 40px; 
+    color: #990b0b;  
+    text-align: center; 
+}
+
+.gallery-section .gallery-list .gallery-item {
+    overflow: hidden; /* يخفي أي جزء من المحتوى يتجاوز حدود العنصر */
+    width: calc(100% / 3 - 32px); /* يحدد عرض كل عنصر كثلث عرض الحاوية، مع خصم 32 بكسل لتناسب الفجوة */
+}
+
+
+.gallery-section .gallery-item .gallery-image {
+    width: 100%; /*  الصورة تملأ عرض العنصر بالكامل */
+    height: 100%; /*  الصورة تملأ ارتفاع العنصر بالكامل */
+    cursor: zoom-in; /* يغير شكل المؤشر إلى علامة تكبير عند المرور فوق الصورة */
+    transition: 0.3s ease; /* يضيف تأثير انتقال سلس عند تغيير الخصائص */
+}
+
+.gallery-section .gallery-item:hover .gallery-image {
+    transform: scale(1.3); /* عند تحريك الماوس فوق الصورة، تتكبير الصورة بمقدار 30% */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* contact us*/
+.contactt {
+    margin: 0; /* يحدد هوامش العنصر إلى صفر */
+    padding: 0; /* يحدد الحشوة الداخلية إلى صفر */
+    box-sizing: border-box; /* يجعل الحجم يشمل الحدود والحشوات */
+    font-family: 'Poppins', sans-serif; /* يحدد خط النص إلى Poppins */
+    position: relative; /* يحدد موضع العنصر كنسبي */
+}
+
+.contactt {
+    position: relative; /* يحدد موضع العنصر كنسبي (مكرر) */
+    min-height: 100vh; /* يضمن أن يكون الحد الأدنى لارتفاع العنصر 100% من ارتفاع النافذة */
+    padding: 50px 100px; /* يضيف حشوة داخلية 50 بكسل من الأعلى والأسفل و100 بكسل من الجانبين */
+    display: flex; /* يجعل العنصر يستخدم نظام الفليكس */
+    justify-content: center; /* يركز المحتوى أفقيًا في المنتصف */
+    align-items: center; /* يركز المحتوى عموديًا في المنتصف */
+    flex-direction: column; /* يجعل العناصر تتوزع عموديًا */
+    background: url(../img/a1.jpg); /* يحدد صورة خلفية */
+    background-size: cover; /* يجعل الصورة تغطي كامل مساحة العنصر */
+}
+
+.contactt .contentt {
+    max-width: 800px; /* يحدد الحد الأقصى لعرض المحتوى إلى 800 بكسل */
+    text-align: center; /* يركز النص في منتصف العنصر */
+}
+
+.contactt .contentt .con-h {
+    font-size: 36px; /* يحدد حجم الخط إلى 36 بكسل */
+    font-weight: 500; /* يحدد وزن الخط إلى 500 (نصف ثقيل) */
+    color: #990b0b; /* يحدد لون النص بلون أحمر داكن */
+}
+
+.con-h {
+    color: #990b0b; /* يحدد لون النص بلون أحمر داكن (مكرر) */
+    font-size: 36px; /* يحدد حجم الخط إلى 36 بكسل (مكرر) */
+    font-weight: 500; /* يحدد وزن الخط إلى 500 (مكرر) */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /* يحدد خط النص إلى مجموعة متنوعة من الخطوط */
+}
+
+.contactt .contentt .con-p1 {
+    font-weight: 300; /* يحدد وزن الخط إلى 300 (خفيف) */
+    color: #fff; /* يحدد لون النص إلى أبيض */
+}
+
+.con-p {
+    font-weight: 300; /* يحدد وزن الخط إلى 300 (خفيف) */
+    color: #080202; /* يحدد لون النص إلى لون داكن جداً */
+    font-size: 15px; /* يحدد حجم الخط إلى 15 بكسل */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* يحدد خط النص إلى مجموعة متنوعة من الخطوط */
+}
+
+.in-s {
+    font-size: 15px; /* يحدد حجم الخط إلى 15 بكسل */
+}
+
+.containerr {
+    width: 100%; /* يجعل عرض الحاوية 100% من عرض العنصر الأب */
+    display: flex; /* يجعل العناصر داخل الحاوية تستخدم نظام الفليكس */
+    margin-top: 30px; /* يضيف هوامش علوية بمقدار 30 بكسل */
+}
+
+.containerr .contact-info {
+    width: 50%; /* يحدد عرض معلومات الاتصال إلى 50% من الحاوية الأب */
+    display: flex; /* يجعل العناصر داخل معلومات الاتصال تستخدم نظام الفليكس */
+    flex-direction: column; /* يجعل العناصر تتوزع عموديًا */
+}
+
+.containerr .contact-info .boxx {
+    position: relative; /* يحدد موضع العنصر كنسبي */
+    padding: 20px 0; /* يضيف حشوة عمودية بمقدار 20 بكسل */
+    display: flex; /* يجعل العناصر داخل .boxx تستخدم نظام الفليكس */
+}
+
+.containerr .contact-info .boxx .icon {
+    min-width: 60px; /* يحدد الحد الأدنى لعرض الأيقونة إلى 60 بكسل */
+    height: 60px; /* يحدد ارتفاع الأيقونة إلى 60 بكسل */
+    background: #fff; /* يحدد لون الخلفية إلى أبيض */
+    display: flex; /* يجعل العناصر داخل الأيقونة تستخدم نظام الفليكس */
+    justify-content: center; /* يركز الأيقونة أفقيًا */
+    align-items: center; /* يركز الأيقونة عموديًا */
+    border-radius: 50%; /* يجعل الزوايا دائرية (يحول الشكل إلى دائرة) */
+    font-size: 22px; /* يحدد حجم الخط داخل الأيقونة إلى 22 بكسل */
+}
+
+.containerr .contact-info .boxx .textt {
+    display: flex; /* يجعل العناصر داخل .textt تستخدم نظام الفليكس */
+    margin-left: 20px; /* يضيف هامش يساري بمقدار 20 بكسل */
+    font-size: 16px; /* يحدد حجم الخط إلى 16 بكسل */
+    color: #fff; /* يحدد لون النص إلى أبيض */
+    flex-direction: column; /* يجعل العناصر تتوزع عموديًا */
+    font-weight: 300; /* يحدد وزن الخط إلى 300 (خفيف) */
+}
+
+.containerr .contact-info .boxx .textt .con-hh {
+    font-weight: 500; /* يحدد وزن الخط إلى 500 (نصف ثقيل) */
+    color: #990b0b; /* يحدد لون النص بلون أحمر داكن */
+}
+
+.contact-form {
+    width: 40%; /* يحدد عرض نموذج الاتصال إلى 40% من عرض الحاوية الأب */
+    padding: 40px; /* يضيف حشوة داخلية بمقدار 40 بكسل */
+    background: #fff; /* يحدد لون الخلفية إلى أبيض */
+}
+
+.contact-form .for-h {
+    font-size: 30px; /* يحدد حجم الخط إلى 30 بكسل */
+    color: #333; /* يحدد لون النص إلى رمادي داكن */
+    font-weight: 500; /* يحدد وزن الخط إلى 500 (نصف ثقيل) */
+}
+
+.contact-form .input-box {
+    position: relative; /* يحدد موضع العنصر كنسبي */
+    width: 100%; /* يجعل عرض عنصر الإدخال 100% */
+    margin-top: 10px; /* يضيف هامش علوي بمقدار 10 بكسل */
+}
+
+.contact-form .input-box input,
+.contact-form .input-box textarea {
+    width: 100%; /* يجعل عرض عناصر الإدخال 100% */
+    padding: 5px 0; /* يضيف حشوة عمودية بمقدار 5 بكسل */
+    font-size: 16px; /* يحدد حجم الخط إلى 16 بكسل */
+    margin: 10px 0; /* يضيف هوامش عمودية بمقدار 10 بكسل */
+    border: none; /* يزيل الحدود */
+    border-bottom: 2px solid #333; /* يضيف حد سفلي بمقدار 2 بكسل بلون رمادي داكن */
+    outline: none; /* يزيل تأثير التركيز الافتراضي */
+    resize: none; /* يمنع تغيير حجم عنصر النص */
+}
+
+.contact-form .input-box .in-s {
+    position: absolute; /* يحدد موضع العنصر كنسبي بالنسبة لوالده */
+    left: 0; /* يحدد موقعه على اليسار */
+    padding: 5px 0; /* يضيف حشوة عمودية بمقدار 5 بكسل */
+    font-size: 16px; /* يحدد حجم الخط إلى 16 بكسل */
+    margin: 10px 0; /* يضيف هوامش عمودية بمقدار 10 بكسل */
+    pointer-events: none; /* يمنع تفاعل المستخدم مع هذا العنصر */
+    transition: 0.5s; /* يضيف تأثير انتقال سلس لمدة 0.5 ثانية */
+    color: #666; /* يحدد لون النص إلى رمادي */
+}
+
+.contact-form .input-box input:focus ~ .in-s,
+.contact-form .input-box input:valid ~ .in-s,
+.contact-form .input-box textarea:focus ~ .in-s,
+.contact-form .input-box textarea:valid ~ .in-s {
+    color: #e91e63; /* يغير لون النص إلى لون وردي عند التركيز أو عند صحة الإدخال */
+    font-size: 12px; /* يحدد حجم الخط إلى 12 بكسل عند التركيز */
+    transform: translate(-20px); /* يحرك النص إلى اليسار */
+}
+
+.contact-form .input-box input[type="submit"] {
+    width: 100px; /* يحدد عرض زر الإرسال إلى 100 بكسل */
+    background: #990b0b; /* يحدد لون الخلفية إلى أحمر داكن */
+    color: #fff; /* يحدد لون النص إلى أبيض */
+    border: none; /* يزيل الحدود */
+    cursor: pointer; /* يغير شكل المؤشر إلى يد عند المرور فوق الزر */
+    padding: 10px; /* يضيف حشوة داخلية بمقدار 10 بكسل */
+    font-size:18px:}
+
+    .footer {
+        color: #fff; /* يحدد لون النص إلى أبيض */
+        text-align: center; /* يركز النص في منتصف العنصر */
+        transform: translateY(60px); /* يحرك العنصر 60 بكسل إلى الأسفل */
+    }
+    
+    .footer::before {
+        position: relative; /* يحدد موضع العنصر كنسبي */
+        left: 0; /* يحدد موقعه على اليسار */
+        top: 0; /* يحدد موقعه من الأعلى */
+        width: 100%; /* يجعل عرض العنصر 100% من عرض الحاوية الأب */
+        height: 100%; /* يجعل ارتفاع العنصر 100% من ارتفاع الحاوية الأب */
+    }
+    
+    .footer .container {
+        position: relative; /* يحدد موضع الحاوية كنسبي */
+    }
+    
+    .p-footer {
+        text-transform: uppercase; /* يجعل جميع حروف النص بالأحرف الكبيرة */
+        padding: 10px; /* يضيف حشوة داخلية بمقدار 10 بكسل */
+        border-bottom: 1px solid white; /* يضيف حد سفلي بلون أبيض */
+        font-size: 21px; /* يحدد حجم الخط إلى 21 بكسل */
+        margin: 20px auto; /* يضيف هوامش عمودية بمقدار 20 بكسل ويضبط الهوامش الأفقية إلى تلقائي (يُركز العنصر) */
+    }
+    
+    .footer .social-icons ion-icon {
+        padding: 10px 15px; /* يضيف حشوة داخلية بمقدار 10 بكسل من الأعلى والأسفل و15 بكسل من اليمين واليسار */
+    }
+    
+    .footer .copyrigght span {
+        font-weight: bold; /* يحدد وزن الخط إلى ثقيل */
+        color: #990b0b; /* يحدد لون النص بلون أحمر داكن */
+        font-style: italic; /* يجعل النص مائلًا */
+    }
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*media for contact us*/
+
+@media (max-width:991px)
+{
+    .contactt{
+        padding: 50px;
+    }
+    .containerr{
+        flex-direction: column;
+    }
+    .containerr .contact-info{
+        margin-bottom:40px;
+    }
+    .containerr .contact-info , .contact-form{
+        width: 100%;
+
+    }
+}
+
+/* ميديا كويري للشاشات الصغيرة */
+@media (max-width: 768px) {
+    .contactt {
+        padding: 30px 20px;
+    }
+
+    .containerr {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .containerr .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .con-h, .con-hh {
+        font-size: 28px;
+    }
+
+    .con-p {
+        font-size: 14px;
+    }
+
+    .footer .p-footer {
+        font-size: 18px;
+    }
+}
+
+/* ميديا كويري للشاشات المتوسطة */
+@media (max-width: 991px) {
+    .contactt {
+        padding: 40px 20px;
+    }
+
+    .containerr {
+        flex-direction: column;
+    }
+
+    .containerr .contact-info {
+        margin-bottom: 20px;
+    }
+
+    .contact-form {
+        padding: 30px;
+    }
+}
+
+/* ميديا كويري للشاشات الكبيرة */
+@media (max-width: 1200px) {
+    .contactt {
+        padding: 50px 50px;
+    }
+
+    .containerr {
+        margin-top: 20px;
+    }
+
+    .contact-info {
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+}
+
+/* ميديا كويري للشاشات الكبيرة جدًا */
+@media (min-width: 1201px) {
+    .containerr {
+        width: 80%;
+    }
+
+    .contact-info {
+        width: 50%;
+    }
+
+    .contact-form {
+        width: 40%;
+    }
+}
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Media Queries for navebar */
+@media (max-width: 1200px) {
+    header {
+        padding: 20px 5%;
+    }
+}
+
+@media (max-width: 992px) {
+    .nav__links li {
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column; /* ترتيب العناصر عمودياً */
+        align-items: flex-start; /* محاذاة العناصر إلى اليسار */
+        padding: 15px 5%;
+    }
+
+    .nav__links {
+        display: flex;
+        flex-direction: column; /* ترتيب الروابط عمودياً */
+        padding: 10px 0;
+        width: 100%; /* ملء العرض بالكامل */
+    }
+
+    .nav__links li {
+        padding: 5px 0; /* تقليل الحشوة */
+        text-align: left; /* محاذاة النص إلى اليسار */
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 24px; /* تقليل حجم الخط للشعار */
+    }
+
+    .h31 {
+        font-size: 18px; /* تقليل حجم الخط لعنوان القسم */
+    }
+
+    p {
+        font-size: 14px; /* تقليل حجم الخط للنص */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Media Queries for home */
+@media (max-width: 1200px) {
+    .home .content {
+        max-width: 35rem; /* تقليل العرض على الشاشات الأصغر */
+    }
+
+    .home .content {
+        font-size: 1.8rem; /* تقليل حجم الخط */
+    }
+}
+
+@media (max-width: 992px) {
+    .home {
+        padding: 20px; /* إضافة حشوة للتأكد من عدم احتواء النص على الحواف */
+    }
+
+    .home .content {
+        font-size: 1.6rem; /* تقليل حجم الخط أكثر */
+    }
+
+    .span-co {
+        font-size: 2.5rem; /* تقليل حجم الخط لـ .span-co */
+    }
+}
+
+@media (max-width: 768px) {
+    .home {
+        min-height: 80vh; /* تقليل ارتفاع القسم على الشاشات الصغيرة */
+        flex-direction: column; /* تغيير التخطيط إلى عمودي */
+        align-items: center; /* محاذاة العناصر في الوسط */
+    }
+
+    .home .content {
+        text-align: center; /* محاذاة النص إلى الوسط */
+        font-size: 1.4rem; /* تقليل حجم الخط بشكل أكبر */
+    }
+
+    .span-co {
+        font-size: 2rem; /* تقليل حجم الخط لـ .span-co */
+    }
+}
+
+@media (max-width: 480px) {
+    .home .content {
+        font-size: 1.2rem; /* تقليل حجم الخط على الشاشات الصغيرة جدًا */
+    }
+
+    .span-co {
+        font-size: 1.5rem; /* تقليل حجم الخط لـ .span-co */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+/*media for about us*/
+@media (max-width: 1200px) {
+    .heading .hh1 {
+        font-size: 45px; /* تقليل حجم الخط */
+    }
+
+    .cont {
+        margin: 50px auto; /* تقليل المسافة حول القسم */
+    }
+
+    .he-cont {
+        width: 90%; /* عرض أكبر على الشاشات الأصغر */
+    }
+
+    .he-image {
+        width: 90%; /* جعل الصورة تتناسب مع الشاشات الأصغر */
+    }
+}
+
+@media (max-width: 992px) {
+    .heading .hh1 {
+        font-size: 40px; /* تقليل حجم الخط أكثر */
+    }
+
+    .he-cont p {
+        font-size: 20px; /* تقليل حجم الخط للنص */
+    }
+}
+
+
+@media (max-width: 1200px) {
+    .heading .hh1 {
+        font-size: 45px; /* تقليل حجم الخط */
+    }
+
+    .cont {
+        margin: 50px auto; /* تقليل المسافة حول القسم */
+    }
+
+    .he-cont {
+        width: 90%; /* عرض أكبر على الشاشات الأصغر */
+    }
+
+    .he-image {
+        width: 90%; /* جعل الصورة تتناسب مع الشاشات الأصغر */
+    }
+}
+
+@media (max-width: 992px) {
+    .heading .hh1 {
+        font-size: 40px; /* تقليل حجم الخط أكثر */
+    }
+
+    .he-cont p {
+        font-size: 20px; /* تقليل حجم الخط للنص */
+    }
+}
+
+@media (max-width: 768px) {
+    .cont {
+        flex-direction: column; /* تغيير التخطيط إلى عمودي */
+        align-items: center; /* محاذاة العناصر إلى الوسط */
+    }
+
+    .he-cont {
+        width: 100%; /* جعل المحتوى يأخذ العرض الكامل */
+        margin: 0 0 20px 0; /* تقليل الهوامش */
+    }
+
+    .he-image {
+        width: 100%; /* جعل الصورة تأخذ العرض الكامل */
+    }
+}
+
+
+@media (max-width: 480px) {
+    .heading .hh1 {
+        font-size: 30px; /* تقليل حجم الخط بشكل أكبر */
+    }
+
+    .he-cont h2 {
+        font-size: 26px; /* تقليل حجم العنوان */
+    }
+
+    .he-cont p {
+        font-size: 18px; /* تقليل حجم النص */
+    }
+
+    .cont {
+        padding: 10px; /* إضافة حشوة للقسم */
+    }
+}
+
+@media (max-width: 375px) {
+    .heading .hh1 {
+        font-size: 26px; /* تقليل حجم الخط للمزيد من التوافق */
+    }
+
+    .he-cont h2 {
+        font-size: 24px; /* تقليل حجم العنوان أكثر */
+    }
+
+    .he-cont p {
+        font-size: 16px; /* تقليل حجم النص بشكل أكبر */
+    }
+
+    img {
+        border-radius: 5px; /* تقليل الزوايا الدائرية للصورة */
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* media for menu*/
+#menu_row {
+    display: flex;
+    padding: 0 100px;
+    flex-wrap: wrap; /* السماح للعناصر بالتفاف */
+}
+
+#menu_col {
+    flex: 1;
+    min-width: 300px; /* عرض الحد الأدنى للعمود */
+}
+
+/* استعلام وسائط للشاشات الصغيرة */
+@media (max-width: 768px) {
+    #menu_row {
+        padding: 0 20px; /* تقليل padding */
+    }
+
+    #menu_col {
+        flex: 1 0 100%; /* السماح للعمود بأخذ العرض الكامل */
+        margin: 10px 0; /* تقليل المسافة بين الأعمدة */
+    }
+
+    #image {
+        width: 120px; /* تقليل عرض الصورة */
+        height: 120px; /* تقليل ارتفاع الصورة */
+    }
+
+    #menu_col h2 {
+        font-size: 1.5rem; /* تقليل حجم الخط */
+    }
+
+    .add-to-cart {
+        padding: 10px 15px; /* زيادة padding في الزر */
+    }
+}
+
+
+
+/* استعلام وسائط للشاشات الكبيرة */
+@media (min-width: 769px) and (max-width: 1024px) {
+    #menu_row {
+        padding: 0 50px; /* تعديل padding للشاشات المتوسطة */
+    }
+
+    #image {
+        width: 140px; /* تعديل عرض الصورة */
+        height: 140px; /* تعديل ارتفاع الصورة */
+    }
+
+    #menu_col h2 {
+        font-size: 1.8rem; /* تعديل حجم الخط */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* media for gallery*/
+@media (max-width: 1200px) {
+    .gallery-section .gallery-list .gallery-item {
+        width: calc(100% / 3 - 20px); /* ثلاثة عناصر في الصف */
+    }
+}
+
+@media (max-width: 800px) {
+    .gallery-section .gallery-list .gallery-item {
+        width: calc(100% / 2 - 20px); /* عنصران في الصف */
+    }
+}
+
+@media (max-width: 500px) {
+    .gallery-section .gallery-list .gallery-item {
+        width: 100%; /* عنصر واحد في الصف */
+    }
+}
+
+
+
+
+
+
+
+
+
+    
+
+
+

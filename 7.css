@@ -1,0 +1,285 @@
+.contactt{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: 'Poppins' ,sans-serif;
+    position: relative;
+}
+.contactt{
+    position: relative;
+    min-height:100vh;
+    padding: 50px 100px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+    background: url(../img/a1.jpg) ;
+    background-size: cover;
+    
+}
+.contactt .contentt{
+    max-width: 800px;
+    text-align: center;
+
+}
+.contactt .contentt .con-h{
+      font-size: 36px;
+      font-weight: 500;
+      color: #990b0b;
+}
+.con-h{
+   color: #990b0b;
+   font-size: 36px;
+   font-weight: 500;
+   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.contactt .contentt .con-p1{
+    font-weight: 300;
+    color: #fff;
+}
+.con-p{
+    font-weight: 300;
+    color: #080202;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.in-s{
+    font-size: 15px;
+}
+.containerr{
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    margin-top: 30px;
+}
+.containerr .contact-info{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    
+}
+.containerr .contact-info .boxx{
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+    
+}
+.containerr .contact-info .boxx .icon{
+    min-width: 60px;
+    height: 60px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 22px;
+
+}
+.containerr .contact-info .boxx .textt{
+    display: flex;
+    margin-left: 20px;
+    font-size: 16px;
+    color: #fff;
+    flex-direction: column;
+    font-weight: 300px;
+
+}
+.containerr .contact-info .boxx .textt .con-hh{
+    font-weight: 500;
+    color: #990b0b;
+}
+
+.contact-form{
+    width: 40%;
+    padding: 40px;
+    background: #fff;
+}
+ .contact-form .for-h{
+    font-size: 30px;
+    color:#333;
+    font-weight: 500;
+}
+.contact-form .input-box{
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+
+}
+.contact-form .input-box input,
+.contact-form .input-box textarea{
+    width: 100%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    
+    border-bottom: 2px solid #333;
+    outline :none;
+    resize:none;
+}
+.contact-form .input-box .in-s{
+    position: absolute;
+    left: 0;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    pointer-events: none;
+    transition: 0.5s;
+    color: #666;
+}
+.contact-form .input-box  input:focus ~.in-s,
+.contact-form .input-box input:valid ~.in-s,
+.contact-form .input-box  textarea:focus ~.in-s,
+.contact-form .input-box textarea:valid ~.in-s
+{
+    color: #e91e63;
+    font-size:12px;
+    transform:translate(-20px)
+
+
+}
+.contact-form .input-box  input[type="submit"]{
+    width: 100px;
+    background:#990b0b;
+    color: #fff;
+    border: none;
+    cursor:pointer;
+    padding: 10px;
+    font-size: 18px;
+}
+.footer{
+    color: #fff;
+    text-align: center;
+    transform:translatey(60px)
+   
+}
+.footer::before{
+    position: relative;
+    left:0;
+    top:0;
+    width: 100%;
+    height: 100%;
+}
+.footer .container{
+    position: relative;
+
+}
+.p-footer{
+    text-transform: uppercase;
+    padding: 10px;
+    border-bottom: 1px solid white;
+    font-size:21px;
+    margin: 20px auto;
+}
+.footer .social-icons ion-icon{
+    padding: 10px 15px;
+}
+.footer .copyrigght span{
+    font-weight: bold;
+    color: #990b0b;
+    font-style: italic;
+    
+}
+@media (max-width:991px)
+{
+    .contactt{
+        padding: 50px;
+    }
+    .containerr{
+        flex-direction: column;
+    }
+    .containerr .contact-info{
+        margin-bottom:40px;
+    }
+    .containerr .contact-info , .contact-form{
+        width: 100%;
+
+    }
+}
+
+/* ميديا كويري للشاشات الصغيرة */
+@media (max-width: 768px) {
+    .contactt {
+        padding: 30px 20px;
+    }
+
+    .containerr {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .containerr .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .con-h, .con-hh {
+        font-size: 28px;
+    }
+
+    .con-p {
+        font-size: 14px;
+    }
+
+    .footer .p-footer {
+        font-size: 18px;
+    }
+}
+
+/* ميديا كويري للشاشات المتوسطة */
+@media (max-width: 991px) {
+    .contactt {
+        padding: 40px 20px;
+    }
+
+    .containerr {
+        flex-direction: column;
+    }
+
+    .containerr .contact-info {
+        margin-bottom: 20px;
+    }
+
+    .contact-form {
+        padding: 30px;
+    }
+}
+
+/* ميديا كويري للشاشات الكبيرة */
+@media (max-width: 1200px) {
+    .contactt {
+        padding: 50px 50px;
+    }
+
+    .containerr {
+        margin-top: 20px;
+    }
+
+    .contact-info {
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+}
+
+/* ميديا كويري للشاشات الكبيرة جدًا */
+@media (min-width: 1201px) {
+    .containerr {
+        width: 80%;
+    }
+
+    .contact-info {
+        width: 50%;
+    }
+
+    .contact-form {
+        width: 40%;
+    }
+}

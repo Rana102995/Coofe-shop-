@@ -1,0 +1,20 @@
+#about{
+    width: 100%;
+    height: 100vh;
+}
+#about .contaiener{
+    padding-top: 70px;
+}
+.head{
+    text-align: center;
+    margin-bottem:50px;
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+}
+.head span{
+color: #b2744b;
+}
+#about .card{
+    border-radius: 40px;
+}

@@ -1,0 +1,109 @@
+/* General styles */
+body {
+    font-family: Verdana, sans-serif; /* تحديد نوع الخط العام للموقع */
+    background-color: #f9f9f9; /* لون خلفية الصفحة */
+    color: #333; /* لون النص العام */
+    margin: 0; /* إزالة الهوامش الافتراضية للصفحة */
+    padding: 0; /* إزالة الحشوة الافتراضية للصفحة */
+}
+
+/* Menu container */
+#menu {
+    padding: 25px 0; /* إضافة حشوة أعلى وأسفل للعنصر */
+}
+
+/* Menu title */
+.menu-title {
+    color: #990b0b; /* لون عنوان القائمة */
+    text-align: center; /* محاذاة النص إلى المركز */
+    margin-bottom: 20px; /* إضافة هامش أسفل العنوان */
+}
+
+/* Section styling */
+#section {
+    padding: 25px 0; /* إضافة حشوة أعلى وأسفل للعنصر */
+    text-align: center; /* محاذاة النص إلى المركز */
+    font-size: 2rem; /* تحديد حجم الخط */
+}
+
+/* Menu layout */
+#menu_row {
+    display: flex; /* استخدام نظام الفليكس لترتيب العناصر */
+    justify-content: space-around; /* توزيع المساحة بين العناصر بالتساوي */
+    padding: 0 100px; /* إضافة حشوة جانبية */
+}
+
+/* Column styling */
+#menu_col {
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); /* إضافة ظل خفيف حول العمود */
+    border: 1px solid #bbb; /* حدود خفيفة حول العمود */
+    background-color: #fff; /* لون خلفية العمود */
+    margin: 10px; /* إضافة هامش حول العمود */
+    padding: 10px; /* إضافة حشوة داخل العمود */
+    flex: 1; /* تحديد أن العمود يأخذ المساحة المتاحة بالتساوي */
+}
+
+/* Enhanced heading styles for h2 */
+#menu_col h2 {
+    background-color: rgb(190, 35, 35); /* لون خلفية العناوين */
+    color: #fff; /* لون النص في العناوين */
+    text-align: center; /* محاذاة النص إلى المركز */
+    padding: 15px; /* إضافة حشوة داخل العناوين */
+    border-radius: 8px; /* جعل زوايا العناوين دائرية */
+    font-family: 'Arial', sans-serif; /* نوع خط مميز للعناوين */
+    font-size: 1.5rem; /* حجم خط أكبر للعناوين */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* إضافة ظل حول العناوين لإعطاء عمق */
+    margin: 10px 0; /* إضافة هامش أعلى وأسفل العناوين */
+    transition: background-color 0.3s, transform 0.3s; /* تأثيرات عند تغيير الحالة (المرور) */
+}
+
+#menu_col h2:hover {
+    background-color: rgb(255, 69, 69); /* تغيير لون الخلفية عند تمرير الماوس */
+    transform: scale(1.05); /* تكبير العنوان قليلاً عند تمرير الماوس */
+}
+
+/* Image styling */
+#image {
+    width: 150px; /* عرض الصورة */
+    height: 150px; /* ارتفاع الصورة */
+    border-radius: 50%; /* جعل الصورة دائرية */
+    padding: 5px; /* إضافة حشوة داخل الإطار */
+    border: 2px solid orange; /* إضافة حدود ملونة حول الصورة */
+}
+
+#image img {
+    width: 100%; /* جعل عرض الصورة 100% من الإطار */
+    height: 100%; /* جعل ارتفاع الصورة 100% من الإطار */
+    border-radius: 50%; /* جعل الصورة داخل الإطار دائرية */
+    object-fit: cover; /* تغطية الإطار بالصورة بدون تشويه */
+}
+
+/* Box styling */
+.box {
+    display: flex; /* استخدام نظام الفليكس لتوزيع العناصر داخل الصندوق */
+    flex-direction: column; /* ترتيب العناصر عمودياً */
+    align-items: center; /* محاذاة العناصر إلى المركز */
+    text-align: center; /* محاذاة النص في الصندوق إلى المركز */
+    margin: 10px 0; /* إضافة هامش عمودي بين الصناديق */
+}
+
+/* Button styling */
+.add-to-cart {
+    background-color: #8f2020e3; /* لون خلفية الزر */
+    color: #fff; /* لون النص في الزر */
+    border: none; /* إزالة الحدود الافتراضية */
+    padding: 10px 15px; /* إضافة حشوة داخل الزر */
+    cursor: pointer; /* تغيير شكل المؤشر عند المرور على الزر */
+    transition: background-color 0.3s; /* تأثير سلس عند تغيير لون الزر */
+}
+
+.add-to-cart:hover {
+    background-color: #a43a3a; /* تغيير لون الخلفية عند تمرير الماوس */
+}
+
+/* Total price styling */
+h2 {
+    text-align: center; /* محاذاة النص إلى المركز */
+    margin-top: 20px; /* إضافة هامش أعلى */
+    font-size: 1.5rem; /* تحديد حجم الخط */
+}

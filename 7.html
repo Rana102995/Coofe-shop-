@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/7.css">
+</head>
+<body>
+    <section class="contactt" id="contact">
+        <div class="contentt">
+            <h2 class="con-h">Contact Us</h2>
+            <p class="con-p">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, neque. Odit provident, maxime dolores neque unde</p>
+        </div>
+        <div class="containerr">
+            <div class="contact-info">
+                <div class="boxx">
+                    <div class="icon"><ion-icon name="location-outline"></ion-icon></div>
+                    <div class="textt">
+                        <h3 class="con-hh">Address</h3>
+                        <p class="con-p">476 sna'a,<br>Sawan <br>09876</p>
+                    </div>
+                </div>
+                <div class="boxx">
+                    <div class="icon"><ion-icon name="call-outline"></ion-icon></div>
+                    <div class="textt">
+                        <h3 class="con-hh">Phone</h3>
+                        <p class="con-p">77-26-83-008</p>
+                    </div>
+                </div>
+                <div class="boxx">
+                    <div class="icon"><ion-icon name="mail-outline"></ion-icon></div>
+                    <div class="textt">
+                        <h3 class="con-hh">Email</h3>
+                        <p class="con-p">Rana albishari9876@gamail.com</p>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="contact-form">
+                <form id="contactForm">
+                    <h2 class="for-h">Send Message</h2>
+                    <div class="input-box">
+                        <input type="text" name="fullName" required="required">
+                        <span class="in-s">Full Name</span>
+                    </div>
+                    <div class="input-box">
+                        <input type="email" name="email" required="required">
+                        <span class="in-s">Email</span>
+                    </div>
+                    <div class="input-box">
+                        <textarea required="required"></textarea>
+                        <span class="in-s">Type Your Message...</span>
+                    </div>
+                    <div class="input-box">
+                        <input type="submit" value="Send">
+                    </div>
+                </form>
+            </div>
+        </div>
+    
+    
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // منع الإرسال الافتراضي للنموذج
+            
+            // عرض رسالة نجاح
+            alert('تم إرسال الرسالة بنجاح!');
+            
+            // إعادة تعيين النموذج
+            this.reset();
+        });
+    </script>
+        
+    <div class="footer">
+        <div class="container">
+            <h2 class="logo">Coffee shop</h2>
+            <p class="p-footer">we are social</p>
+            <div class="social-icons">
+                <ion-icon name="logo-facebook"></ion-icon>
+                <ion-icon name="logo-twitter"></ion-icon>
+                <ion-icon name="home-outline"></ion-icon>
+                <ion-icon name="logo-linkedin"></ion-icon>
+            </div>
+            <p class="copyrigght">&copy;2025<span>coffe shop</span> All Right Reserved</p>
+    </div>
+    </div>
+    
+    
+    
+    
+
+</section>
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    
+</body>
+</html>

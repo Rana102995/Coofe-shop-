@@ -1,0 +1,111 @@
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex; /* استخدام flexbox لتوزيع العناصر */
+    flex-direction: column; /* ترتيب العناصر عمودياً */
+    align-items: center; /* محاذاة العناصر إلى المركز */
+    justify-content: center; /* جعل العناصر في الوسط عمودياً */
+    background: linear-gradient(to bottom right, #f9d5d5, #f19292); /* تدرج خلفية */
+    padding: 20px; /* إضافة حشوة */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* إضافة ظل */
+}
+
+
+.h-map {
+    color: #990b0b; /* لون النص */
+    margin-bottom: 30px; /* هامش أسفل العنوان */
+    padding: 10px; /* حشوة داخل العنوان */
+    font-weight: bold; /* جعل الخط ثقيل */
+    text-align: center; /* محاذاة النص إلى المركز */
+    font-size: 2rem; /* حجم خط أكبر */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3); /* تأثير ظل على النص */
+}
+
+
+iframe {
+    width: 80%; /* عرض الإطار */
+    height: 450px; /* ارتفاع الإطار */
+    border: 3px solid #990b0b; /* حدود ملونة */
+    border-radius: 10px; /* زوايا مستديرة */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* إضافة ظل */
+    transition: transform 0.3s; /* تأثير عند التحريك */
+}
+
+iframe:hover {
+    transform: scale(1.02); /* تكبير الإطار عند التحويم */
+}
+
+
+.table-container {
+    font-family: 'Arial', sans-serif; /* نوع الخط */
+    display: flex; /* استخدام flexbox */
+    flex-direction: column; /* ترتيب العناصر عمودياً */
+    align-items: center; /* محاذاة العناصر إلى المركز */
+    background-color: rgba(241, 167, 167, 0.9); /* لون خلفية شفاف */
+    border: 2px solid #f3f1f1; /* حدود خفيفة */
+    border-radius: 10px; /* زوايا مستديرة */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* إضافة ظل */
+    margin-top: 20px; /* إضافة هامش أعلى */
+    padding: 20px; /* إضافة حشوة داخل */
+    backdrop-filter: blur(5px); /* تأثير ضبابي للخلفية */
+}
+
+
+table {
+    width: 90%; /* عرض الجدول */
+    border-collapse: collapse; /* دمج الحدود */
+}
+
+
+th, td {
+    border: 2px solid #990b0b; /* حدود خفيفة */
+    padding: 15px; /* حشوة داخل الخلايا */
+    text-align: center; /* محاذاة النص في الخلايا إلى المركز */
+    background-color: rgba(153, 11, 11, 0.6); /* لون خلفية الخلايا */
+    transition: background-color 0.3s; /* تأثير سلس عند التغيير */
+}
+
+th:hover, td:hover {
+    background-color: rgba(255, 69, 69, 0.8); /* تغيير لون الخلفية عند التحويم */
+    cursor: pointer; /* تغيير المؤشر عند المرور */
+}
+
+.h-table {
+    text-align: center; 
+    color: #990b0b; 
+    font-style: italic; 
+    margin-bottom: 10px; /* هامش أسفل العنوان */
+    font-size: 1.5rem; /* حجم خط أكبر */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3); /*  ظل على النص */
+}
+
+
+
+
+@media (max-width: 800px) {
+    .container {
+        flex-direction: column; /* ضبط الاتجاه إلى عمودي */
+        align-items: center; /* مركز العناصر */
+    }
+    iframe {
+        width: 80%; /* عرض الخريطة بالكامل */
+    }
+    .table-container {
+        width: 90%; /* عرض الجدول بالكامل */
+        transform: translateY(0); /* إعادة موضع الجدول */
+    }
+}
+
+@media (max-width: 500px) {
+    .h-map, .h-table {
+        font-size: 1.5em; /* تقليل حجم الخط */
+    }
+    th, td {
+        padding: 10px; /* تقليل الحشوة */
+    }
+    input[type="text"] {
+        width: 90%; /* عرض أكبر للحقل النصي */
+    }
+}
+

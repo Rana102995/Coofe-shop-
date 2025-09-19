@@ -1,0 +1,238 @@
+img{
+    width: 80px;
+   
+}
+body{
+    margin: 0rem;
+}
+header{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: #232323;
+
+}
+li,a{
+    font-family:sans-serif;
+    font-weight: 500px;
+    font-size: 16px;
+    color: #edf0f1;
+    text-decoration: none;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+}
+.logo{
+    cursor: pointer;
+    color: #edf0f1;
+   
+}
+.first-letter{
+    font-style: italic;
+    color: rgb(190, 35, 35);
+
+}
+.nav__links{
+    list-style: none;
+}
+.nav__links li{
+    display:inline-block;
+    padding: 0px 20px;
+}
+.nav__links li a{
+    transition: all 0.3s ease 0s;
+}
+.nav__links li a:hover{
+    color: rgb(190, 35, 35);
+}
+button{
+    padding: 9px 25px;
+    background-color: rgba(0,136,139,1);
+    border: none;
+    border-radius: 50px;
+    cursor:pointer;
+    transition:all 0.3s ease 0s; 
+
+}
+button:hover{
+    background-color: rgba(0,136,169,0.8);
+}
+.home{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background:url(../img/InShot_20240915_112310220.jpg) no-repeat;
+    background-size:cover;
+    background-position: center;
+}
+.home .content{
+    max-width:40rem;
+}
+.home .content{
+    font-size: 2rem;
+    
+    color: #edf0f1;
+}
+h3{
+    color: brown;
+    font-style: italic;
+    
+}
+span{
+    font-size: 3rem;
+}
+
+.headingg{
+    text-align: center;
+    color: azure;
+    text-transform: uppercase;
+    padding-bottom: 3.5rem;
+    font-size: 4rem;
+}
+.aboutt{
+    background-color: #070707;
+}
+.contentt{
+    color: #fff;
+
+}
+.span{
+    color: aliceblue;
+    text-transform: uppercase;
+    font-style: italic;
+}
+.headingg{
+    background-color: #dfaea2;
+    text-align: center;
+    ;
+}
+.aboutt.roww{
+    display: flex;
+    align-items:center;
+    background:var(--black);
+    flex-wrap: wrap;
+}
+.imagee{
+    width: 50%;
+    
+}
+.aboutt.roww .imagee{
+    flex:1 1 45rem;
+}
+.aboutt.roww .imagee img{
+    width: 100%;
+} 
+.aboutt.roww .contentt{
+    flex:1 1 45rem;
+    padding: 2rem;
+}
+.aboutt.roww .contentt h3{
+    font-size: 3rem;
+    color: #fff;
+}
+.aboutt.roww .contentt p{
+    font-size: 1.6rem;
+    color: #fff;
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+
+
+
+
+
+
+.sp{
+    display: flex;
+}
+.title{
+    font-size: 56px;
+    color: #fff;
+    font-weight: 600px;
+}
+.home p{
+    color: rgb(236, 104, 43);
+    font-size: 20px;
+    padding: 10px;
+    
+}
+.heading{
+    text-align: center;
+    background-color:#654942 ;
+
+}
+.pro{
+    color: rgb(206, 74, 74);
+    font-size:90px;
+    font-style: italic;
+}
+.producct .box-c{
+display:flex;
+flex-wrap: wrap;
+gap: 1.5rem;
+justify-content: space-between;
+
+}
+.producct .box-c:hover{
+    transform: scale(1.1);
+}
+.contact{
+    background-color: #070707;
+}
+.contact .row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.contact .row form{
+    flex:1 1 40rem;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 .5rem 1.5rem rgba(182, 97, 97, 0.1);
+    border: rem solid rgba(0,0,0,.1);
+    background: #0d0d0d;
+    background-repeat: repeat-y;
+    border-radius:;
+}
+.contact .row .imaage{
+    flex:1 1 40rem;
+}
+.contact .row .imaage img{
+    width: 100%;
+}
+.contact .row form .box{
+    padding: 1rem;
+    font-size: 1.7rem;
+    color: #333;
+    text-transform: none;
+    border: rem solid rgba(0,0,0,1);
+    border-radius: 1rem;
+    margin: .7rem;
+    width: 50%;
+}
+.contact .row form .box:focus{
+    border-color:#c17463;
+}
+.contact .row form textarea{
+    height: 15rem;
+    resize: none;
+}
+.heading1{
+    background-color: #dfaea2;
+    text-align: center;
+}
+span{
+    font-style: italic;
+    font-size: 90px;
+    color: rgb(206, 74, 74);
+}
+.div-section{
+    display: flex;
+    
+}
+.image{
+    height: 200px;
+    width: 100%;
+}
